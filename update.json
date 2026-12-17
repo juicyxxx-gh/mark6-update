@@ -1,8 +1,8 @@
 {
-    "versionCode":  33,
-    "versionName":  "1.32",
+    "versionCode":  34,
+    "versionName":  "1.33",
     "apkUrl":  "https://gh-proxy.com/https://raw.githubusercontent.com/juicyxxx-gh/mark6-update/main/mark6-debug.apk",
-    "sha256":  "81dfcb470777abcc335f43608d9f02082e9bf31998ba8593a02b314dedc1ca6e",
-    "notes":  "微信分享兼容：接收任意分享类型，非文本分享会提示收到的类型",
+    "sha256":  "d182c3e3b2f5b84f3db2297c50ef8650dd657340a48d7d31b1452f866dd96e90",
+    "notes":  "1. 纯规则四层管线解析，移除AI兜底并支持自动规则学习；2. 标题行/昵称行/时间行直接忽略不进失败列表；3. 失败列表新增一键清除按钮",
     "mandatory":  false
 }

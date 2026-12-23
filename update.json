@@ -1,8 +1,8 @@
 {
-    "versionCode":  35,
-    "versionName":  "1.34",
+    "versionCode":  36,
+    "versionName":  "2.0",
     "apkUrl":  "https://gh-proxy.com/https://raw.githubusercontent.com/juicyxxx-gh/mark6-update/main/mark6-debug.apk",
-    "sha256":  "7e47082d889c78fcffe78421508587b52e110c75f54ef8b4b19e33092a219a6e",
-    "notes":  "1. 支持共享玩法作用域+批量分配标记（如平猴,蛇各100、平特猴蛇各100、猴,蛇平特各100、猴,蛇各平100、各100：平猴,蛇等）；2. 测试样本与日志脱敏清理",
+    "sha256":  "86982cbf06fe2de6d4f25240e064a390d8d88a0374bfd94d186aaf48ee805ec2",
+    "notes":  "版本更新至 v2.0",
     "mandatory":  false
 }

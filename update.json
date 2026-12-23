@@ -1,8 +1,8 @@
 {
-    "versionCode":  36,
-    "versionName":  "2.0",
+    "versionCode":  37,
+    "versionName":  "2.1",
     "apkUrl":  "https://gh-proxy.com/https://raw.githubusercontent.com/juicyxxx-gh/mark6-update/main/mark6-debug.apk",
-    "sha256":  "86982cbf06fe2de6d4f25240e064a390d8d88a0374bfd94d186aaf48ee805ec2",
-    "notes":  "版本更新至 v2.0",
+    "sha256":  "57389aabd8f9772580d20212ef087f778a37c02c22952a319bf72da19f381868",
+    "notes":  "1. 支持重复前缀/半省略/口语连词（如平鸡，平虎各200、平鸡，虎，平兔各200、平鸡和平虎各200）；2. 统一三档标记语义：波色/生肖用各或=按组计，用各数/各号/个数/每个/各位展开到每号计；3. 支持跨市场共享金额（港02，澳04各50）与混写区分（鼠 02 各 10 / 各数 10）",
     "mandatory":  false
 }

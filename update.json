@@ -1,8 +1,8 @@
 {
-    "versionCode":  34,
-    "versionName":  "1.33",
+    "versionCode":  35,
+    "versionName":  "1.34",
     "apkUrl":  "https://gh-proxy.com/https://raw.githubusercontent.com/juicyxxx-gh/mark6-update/main/mark6-debug.apk",
-    "sha256":  "d182c3e3b2f5b84f3db2297c50ef8650dd657340a48d7d31b1452f866dd96e90",
-    "notes":  "1. 纯规则四层管线解析，移除AI兜底并支持自动规则学习；2. 标题行/昵称行/时间行直接忽略不进失败列表；3. 失败列表新增一键清除按钮",
+    "sha256":  "7e47082d889c78fcffe78421508587b52e110c75f54ef8b4b19e33092a219a6e",
+    "notes":  "1. 支持共享玩法作用域+批量分配标记（如平猴,蛇各100、平特猴蛇各100、猴,蛇平特各100、猴,蛇各平100、各100：平猴,蛇等）；2. 测试样本与日志脱敏清理",
     "mandatory":  false
 }
